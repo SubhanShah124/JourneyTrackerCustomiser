@@ -1,6 +1,7 @@
 # Journey Tracker Customiser
 ## Overview
 Journey tracker customizer lets you change your journey tracker bacground, title background color and more with a chrome extention
+![preview](http://subhan.rf.gd/Photos/github.png)
 ## Installation steps
 - Get the zip from the releases
 - Extract the zip
